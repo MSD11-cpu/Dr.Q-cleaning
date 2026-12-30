@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Dr. Q Custom Brand Tokens */
+:root {
+  --color-brand-blue: #0056D2;
+  --color-brand-blue-hover: #0043A8;
+  --color-brand-navy: #0F172A;
+  --color-brand-light-blue: #F0F6FE;
+  --color-brand-accent: #25D366; /* WhatsApp official green */
+}
+
+/* Subtle soft blue ambient glow for hero and highlight sections */
+.bg-soft-glow {
+  background: radial-gradient(circle at 50% 10%, rgba(0, 86, 210, 0.07) 0%, rgba(240, 246, 254, 0.5) 45%, rgba(255, 255, 255, 1) 100%);
+}
+
+.bg-hero-glow {
+  background: radial-gradient(circle at 50% 20%, rgba(0, 86, 210, 0.09) 0%, rgba(240, 246, 254, 0.6) 50%, #ffffff 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

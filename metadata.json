@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Q Cleaning & Fumigation Services",
+  "description": "Professional residential and commercial cleaning, recurring maid services, and pest fumigation in Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
